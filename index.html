@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RBI Grade B study plan</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0b0d0f">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#d5dbe0,#16191c);--panel:light-dark(#ffffff,#21262b);--ink:light-dark(#0b0d0f,#eef1f3);--mut:light-dark(#545c64,#9aa4ad);--line:light-dark(#b9c1c8,#333a41);--red:#e8251a;--p1:light-dark(#0b0d0f,#eef1f3);--p2:#e8251a;--ok:light-dark(#1f6f3a,#5fcf84)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.1;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+.scroll{overflow-x:auto}
+button,input,select,textarea{font:inherit;font-size:16px;color:inherit}
+button{min-height:44px;padding:0 16px;border:1.5px solid var(--ink);background:var(--panel);border-radius:6px;cursor:pointer;font-weight:600}
+button.pri{background:var(--ink);color:var(--bg)}
+button.sm{min-height:36px;padding:0 10px;font-size:14px}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+input,select,textarea{min-height:44px;padding:8px 10px;border:1.5px solid var(--line);border-radius:6px;background:var(--panel);width:100%}
+label{display:block;font-size:14px;color:var(--mut);font-weight:500}
+.panel{background:var(--panel);border-radius:10px;padding:18px}
+.mut{color:var(--mut)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+header{background:var(--ink);color:var(--bg)}
+header .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding-block:14px}
+header h1{font-size:20px}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:inherit;text-decoration:none;padding:10px 12px;border-radius:6px;font-weight:600;font-size:15px}
+nav a[aria-current]{background:var(--red);color:#fff}
+#banner{font-size:14px;padding:8px 16px;text-align:center;background:var(--red);color:#fff}
+#banner:empty{display:none}
+</style>
+<header><div class="wrap"><h1>RBI Grade B · 6th attempt</h1>
+<nav id="nav"><a href="#today">Today</a><a href="#progress">Progress</a><a href="#plan">Plan</a><a href="#topics">Topics</a><a href="#tests">Quizzes &amp; mocks</a><a href="#settings">Settings</a></nav></div></header>
+<div id="banner">Loading your saved data…</div>
+
+<style>
+main{padding-block:18px 60px}
+section.view{display:none}section.view.on{display:block}
+.hero{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:14px}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
+.read{background:var(--ink);color:var(--bg);border-radius:10px;padding:22px;display:flex;flex-direction:column;gap:14px}
+.read .big{font:700 clamp(48px,9vw,88px)/1 "Inter Tight",sans-serif}
+.read .tr{display:inline-block;background:var(--red);color:#fff;padding:4px 10px;border-radius:4px;font-weight:600;font-size:14px}
+.strips{display:grid;gap:10px}
+.strip{background:var(--panel);border-radius:10px;padding:14px 16px}
+.strip h3{font-size:15px;margin-bottom:6px}
+.tasks{margin:0;padding-left:20px}
+.tasks li{margin:4px 0}
+.split{display:flex;height:12px;border-radius:3px;overflow:hidden;margin:8px 0 4px}
+.split i{display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+.due li{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}
+.due{list-style:none;margin:0;padding:0}
+</style>
+<main class="wrap">
+<section class="view" id="v-today">
+ <div class="hero">
+  <div class="read">
+   <div><span class="tr" id="t-tr"></span></div>
+   <div><div class="big" id="t-hrs">–</div><div id="t-hlab">planned today</div></div>
+   <div class="split" id="t-split"></div>
+   <div id="t-splab" style="font-size:14px"></div>
+   <div style="display:flex;gap:24px;flex-wrap:wrap;margin-top:auto">
+    <div><div style="font:700 34px/1 'Inter Tight'" id="t-p1d">–</div><div style="font-size:14px">days to Phase 1</div></div>
+    <div><div style="font:700 34px/1 'Inter Tight'" id="t-p2d">–</div><div style="font-size:14px">days to Phase 2</div></div>
+   </div>
+  </div>
+  <div class="strips">
+   <div class="strip"><h3 id="t-date"></h3><ul class="tasks" id="t-tasks"></ul></div>
+   <div class="strip"><h3>Revisions due <span class="mut" id="t-duec"></span></h3><ul class="due" id="t-due"></ul></div>
+  </div>
+ </div>
+
+ <div class="panel" style="margin-top:14px">
+  <div class="row" style="justify-content:space-between"><h2 style="font-size:22px">Log study hours</h2>
+   <div style="width:190px"><label for="l-date">Date</label><input type="date" id="l-date"></div></div>
+  <p class="mut" style="margin:6px 0 12px;font-size:14px">Enter hours in decimals: 0.5 = 30 min. Phase 1 = QRE, GA, Phase 1 mocks. Phase 2 = ESI, FM, English, revision, descriptive quizzes and mocks.</p>
+  <div class="grid" id="l-fields"></div>
+  <div class="grid" style="margin-top:10px">
+   <div><label for="l-gist">Gist in office (min)</label><input type="number" id="l-gist" min="0" step="5" inputmode="numeric"></div>
+   <div><label for="l-edi">Editorial</label><select id="l-edi"><option value="">Not done</option><option value="read">Read + 3-line summary</option><option value="precis">Wrote 150-word precis</option></select></div>
+   <div style="grid-column:span 2"><label for="l-note">Note</label><input id="l-note" placeholder="What went well, what to fix"></div>
+  </div>
+  <div class="row" style="margin-top:12px"><button class="pri" id="l-save">Save day</button><span id="l-msg" class="mut"></span></div>
+ </div>
+</section>
+
+<style>
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.kpi{background:var(--panel);border-radius:10px;padding:16px}
+.kpi .n{font:700 40px/1 "Inter Tight",sans-serif}
+.bar{height:14px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:10px;position:relative}
+.bar i{position:absolute;inset:0 auto 0 0;background:var(--ink)}
+.bar i.r{background:var(--red)}
+.bar b{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--red)}
+.wk{display:grid;grid-template-columns:90px minmax(0,1fr) 70px;gap:8px;align-items:center;font-size:14px;padding:4px 0}
+.wk .b{height:20px;position:relative;background:var(--bg);border-radius:3px}
+.wk .b i{position:absolute;inset:0 auto 0 0;border-radius:3px}
+.leg{display:flex;gap:16px;flex-wrap:wrap;font-size:14px}
+.leg span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+</style>
+<section class="view" id="v-progress">
+ <h2 style="font-size:clamp(28px,4vw,44px);margin-bottom:6px" id="p-head">Progress</h2>
+ <p class="mut" id="p-sub" style="margin:0 0 16px"></p>
+ <div class="panel" id="p-cov" style="margin-bottom:14px"></div>
+ <div class="kpis" id="p-kpis"></div>
+ <div class="panel" style="margin-top:14px">
+  <div class="row" style="justify-content:space-between;align-items:center"><h3 style="font-size:20px">Hours by week: planned vs logged</h3>
+   <div class="leg"><span style="--c:var(--line)">Planned</span><span style="--c:var(--ink)">Phase 1</span><span style="--c:var(--red)">Phase 2</span></div></div>
+  <div id="p-weeks" style="margin-top:10px"></div>
+ </div>
+ <div class="panel" style="margin-top:14px"><h3 style="font-size:20px;margin-bottom:10px">Hours by subject</h3><div id="p-subj"></div></div>
+</section>
+
+<style>
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:600}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.chip{display:inline-block;font-size:12px;padding:2px 7px;border-radius:4px;background:var(--bg);margin:1px 3px 1px 0;font-weight:600}
+.chip.r{background:var(--red);color:#fff}
+tr.now td{background:color-mix(in srgb,var(--red) 10%,transparent)}
+</style>
+<section class="view" id="v-plan">
+ <h2 style="font-size:clamp(28px,4vw,44px)">Week-by-week plan</h2>
+ <p class="mut" id="pl-sub"></p>
+ <div class="panel"><div class="scroll"><table class="stack" id="pl-tab"></table></div></div>
+</section>
+
+<style>
+.tp{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;padding:10px 0;border-bottom:1px solid var(--line);align-items:center}
+.tp .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tp .meta{font-size:13px;color:var(--mut)}
+.pbar{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 14px}
+.sec{font:600 13px Inter;color:var(--mut);margin:16px 0 0}
+</style>
+<section class="view" id="v-topics">
+ <h2 style="font-size:clamp(28px,4vw,44px)">ESI and FM topics</h2>
+ <p class="mut" style="max-width:70ch">Tick <b>Studied</b> once you finish a topic with active recall. Then tick <b>Gist</b> once its gist is written (gist time is part of each topic's slot). The app schedules Phase 2 revisions 7, 21 and 45 days after studying (GA: 3, 10, 25; QRE: 7, 21). Tick <b>Answer ✓</b> when you write a timed answer on a Phase 2 topic in Tranche 3. Each revision means 10 minutes of answering your gist's questions from memory. Tick <b>Gist</b> once its one-page gist is in your Word file. Headings follow the official Phase 2 syllabus. Red tags mark topics set as descriptive questions in 3 or more of the six papers from 2021 to 2026, based on memory-based recollections (EduTap, Anuj Jindal, Bankersadda, Adda247). Add any topic your CGB course splits out.</p>
+ <div class="pbar"><select id="tp-f" style="width:auto"><option value="all">All topics</option><option value="due">Due for revision</option><option value="todo">Not studied</option><option value="nogist">Studied, no gist</option><option value="hot">Asked in 3+ of 2021–26</option><option value="unsched">Not scheduled</option><option value="mgmt">Management only</option><option value="fin">Finance only</option><option value="esi">ESI only</option><option value="ga">GA only</option><option value="qre">QRE only</option><option value="never">Not asked 2021–26</option></select><span id="tp-sum" class="mut" style="align-self:center"></span></div>
+ <div class="panel" id="tp-list"></div>
+ <div class="panel" style="margin-top:14px"><h3 style="font-size:18px;margin-bottom:8px">Add a topic</h3>
+  <div class="row"><div style="width:180px"><label for="tp-pp">Section</label><select id="tp-pp"></select></div><div style="flex:1 1 240px"><label for="tp-nm">Topic</label><input id="tp-nm"></div><button id="tp-add">Add</button></div></div>
+</section>
+
+<section class="view" id="v-tests">
+ <h2 style="font-size:clamp(28px,4vw,44px)">Quizzes and mocks</h2>
+ <div class="panel" style="margin-top:12px">
+  <div class="grid">
+   <div><label for="ts-d">Date</label><input type="date" id="ts-d"></div>
+   <div><label for="ts-t">Type</label><select id="ts-t"><option>Ph2 weekend quiz</option><option>Ph2 full mock</option><option>Ph2 sectional</option><option>Ph1 full mock</option><option>Ph1 sectional</option></select></div>
+   <div><label for="ts-p">Paper / section</label><select id="ts-p"><option>ESI</option><option>FM</option><option>English</option><option>ESI + FM</option><option>Full Phase 1</option><option>Reasoning</option><option>Quant</option><option>English (Ph1)</option><option>GA</option></select></div>
+   <div><label for="ts-s">Score</label><input type="number" id="ts-s" step="0.25" inputmode="decimal"></div>
+   <div><label for="ts-m">Out of</label><input type="number" id="ts-m" step="1" inputmode="decimal"></div>
+  </div>
+  <div style="margin-top:10px"><label for="ts-n">Takeaway (what to fix next)</label><input id="ts-n"></div>
+  <div class="row" style="margin-top:12px"><button class="pri" id="ts-add">Add result</button><span class="mut" id="ts-msg"></span></div>
+ </div>
+ <div class="panel" style="margin-top:14px"><div class="scroll"><table class="stack" id="ts-tab"></table></div></div>
+</section>
+
+<style>
+.fs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+</style>
+<section class="view" id="v-settings">
+ <h2 style="font-size:clamp(28px,4vw,44px)">Settings</h2>
+ <p class="mut" style="max-width:70ch">RBI's recruitment calendar of 22 October 2026 gives only months: Phase 1 in April 2027, Phase 2 in May/June 2027. The dates below (Sat 10 April and Sat 22 May) are estimates from the last three cycles: about 45 days from notification to Phase 1 and 42 days from Phase 1 to Phase 2. Replace them with the exact dates once the February notification is out, and every tranche will recalculate. If Phase 1 falls after 14 April, Tranche 2 continues until the exam at 80% Phase 1, with a Phase 2 quiz every Sunday.</p>
+ <div class="panel">
+  <div class="fs">
+   <div><label for="s-start">Plan starts</label><input type="date" id="s-start"></div>
+   <div><label for="s-t1">Tranche 1 ends</label><input type="date" id="s-t1"></div>
+   <div><label for="s-t2">Tranche 2 nominal end</label><input type="date" id="s-t2"></div>
+   <div><label for="s-p1">Phase 1 exam</label><input type="date" id="s-p1"></div>
+   <div><label for="s-p2">Phase 2 exam</label><input type="date" id="s-p2"></div>
+   <div><label for="s-wd">Hours: weekdays and 1st/3rd/5th Sat</label><input type="number" id="s-wd" step="0.5" min="0"></div>
+   <div><label for="s-off">Hours: Sundays and 2nd/4th Sat</label><input type="number" id="s-off" step="0.5" min="0"></div>
+   <div><label for="s-leave">Rest day every 4 weeks</label><select id="s-leave"><option value="sun">A Sunday</option><option value="wed">A Wednesday</option><option value="none">No rest day</option></select></div>
+   <div><label for="s-wkm">Weekday Phase 1 mocks start (Mon/Wed/Fri)</label><input type="date" id="s-wkm"></div>
+   <div style="grid-column:1/-1"><label for="s-extra">Extra study days (holidays, leave): one date per line as YYYY-MM-DD. Each counts as a 5-hour day and takes topics, so use them to catch up.</label><textarea id="s-extra" rows="3" placeholder="2027-01-26"></textarea></div>
+   <div><label for="s-tp1">Target Phase 1 hrs</label><input type="number" id="s-tp1" min="0"></div>
+   <div><label for="s-tp2">Target Phase 2 hrs</label><input type="number" id="s-tp2" min="0"></div>
+  </div>
+  <div class="row" style="margin-top:14px"><button class="pri" id="s-save">Save settings</button><span class="mut" id="s-msg"></span></div>
+ </div>
+ <div class="panel" style="margin-top:14px">
+  <h3 style="font-size:18px">Backup</h3>
+  <p class="mut" style="font-size:14px">Your data lives only in this browser on this device. Download a backup file every week, and use it to move your data to another device or browser.</p><div class="row" style="margin-bottom:10px"><button class="pri" id="b-dl">Download backup file</button><label for="b-file" style="flex:1 1 220px">Restore from a backup file<input type="file" id="b-file" accept=".json,application/json"></label></div><p class="mut" style="font-size:14px">Or copy and paste the backup as text:</p>
+  <textarea id="b-txt" rows="5" style="font-size:13px"></textarea>
+  <div class="row" style="margin-top:10px"><button id="b-copy">Copy backup</button><button id="b-imp">Restore from pasted text</button><span class="mut" id="b-msg"></span></div>
+ </div>
+</section>
+</main>
+
+<script>
+{
+const DEF={start:'2026-12-15',t1:'2027-02-14',t2:'2027-04-14',p1:'2027-04-10',p2:'2027-05-22',extra:['2027-05-01','2027-05-17','2027-05-20'],wkm:'2027-03-15',wd:2,off:5,leave:'sun',tp1:120,tp2:130};
+const CATS=[['qre','QRE practice',1],['ga','GA (CGB)',1],['p1m','Ph1 mock + analysis',1],['esi','ESI',2],['fm','FM',2],['eng','English / editorial',2],['rev','Revision',2],['p2t','Ph2 quiz / mock',2]];
+const TOPICS=[{"id":"tm1","p":"mgmt","sec":"Communication","n":"Communication: process and channels","y":[24,26]},{"id":"tm2","p":"mgmt","sec":"Communication","n":"Communication: barriers, non-verbal, role of IT","y":[22,25,26]},{"id":"tm3","p":"mgmt","sec":"Ethics and corporate governance","n":"Ethics: meaning, why problems occur, theories","y":[22,24]},{"id":"tm4","p":"mgmt","sec":"Ethics and corporate governance","n":"Ethics: theories (contd.) and moral issues by function","y":[24]},{"id":"tm5","p":"mgmt","sec":"Ethics and corporate governance","n":"Code of ethics vs code of conduct, board role, best practices","y":[22,23,25]},{"id":"tm6","p":"mgmt","sec":"Organisational behaviour","n":"Leadership: trait and behavioural theories","y":[24,26]},{"id":"tm7","p":"mgmt","sec":"Organisational behaviour","n":"Leadership: contingency, charismatic, transactional vs transformational","y":[21,26]},{"id":"tm8","p":"mgmt","sec":"Organisational behaviour","n":"Organisational change: Lewin, resistance to change","y":[22,25]},{"id":"tm9","p":"mgmt","sec":"Organisational behaviour","n":"Organisational development: action research, positive model","y":[]},{"id":"tm10","p":"mgmt","sec":"Ethics and corporate governance","n":"Corporate governance: factors and mechanisms","y":[21,26]},{"id":"tm11","p":"mgmt","sec":"Ethics and corporate governance","n":"Corporate governance: role of board and auditor","y":[26]},{"id":"tm12","p":"mgmt","sec":"Organisational behaviour","n":"Johari Window and transactional analysis","y":[26]},{"id":"tm13","p":"mgmt","sec":"Organisational behaviour","n":"Conflict: sources, types, management","y":[26]},{"id":"tm14","p":"mgmt","sec":"Organisational behaviour","n":"Personality and the Big Five","y":[23]},{"id":"tm15","p":"mgmt","sec":"Organisational behaviour","n":"Reinforcement","y":[21]},{"id":"tm16","p":"mgmt","sec":"Organisational behaviour","n":"Perception and perceptual errors","y":[]},{"id":"tm17","p":"mgmt","sec":"Organisational behaviour","n":"Motivation: content theories (Maslow, ERG, McClelland, Herzberg)","y":[]},{"id":"tm18","p":"mgmt","sec":"Organisational behaviour","n":"Motivation: process theories (Adams, Vroom)","y":[]},{"id":"tm19","p":"mgmt","sec":"Organisational behaviour","n":"Emotional intelligence","y":[]},{"id":"tm20","p":"mgmt","sec":"Fundamentals of management","n":"Evolution of management thought: scientific and administrative (Fayol)","y":[23]},{"id":"tm21","p":"mgmt","sec":"Fundamentals of management","n":"Human relations, systems approach and bureaucracy","y":[]},{"id":"tm22","p":"mgmt","sec":"Fundamentals of management","n":"Management functions and managerial roles","y":[]},{"id":"tm23","p":"mgmt","sec":"Fundamentals of management","n":"Nudge theory","y":[]},{"id":"tf1","p":"fin","sec":"Financial system","n":"FinTech and digital payments: UPI, payment instruments","y":[23,26]},{"id":"tf2","p":"fin","sec":"Financial system","n":"IT in banking: AI, blockchain, Account Aggregator, cyber security","y":[22,25]},{"id":"tf3","p":"fin","sec":"General topics","n":"Financial inclusion and NSFI 2025-30","y":[23,26]},{"id":"tf4","p":"fin","sec":"Financial system","n":"Functions of RBI; RBI income and surplus transfer","y":[25,26]},{"id":"tf5","p":"fin","sec":"Financial system","n":"Banking system: structure and developments (ECL, NPA, IBC)","y":[]},{"id":"tf6","p":"fin","sec":"Financial system","n":"Financial institutions: SIDBI, EXIM, NABARD, NHB, NaBFID","y":[21]},{"id":"tf7","p":"fin","sec":"Financial system","n":"Non-banking system: NBFCs, microfinance","y":[]},{"id":"tf8","p":"fin","sec":"Financial markets","n":"Money market and LTRO","y":[22]},{"id":"tf9","p":"fin","sec":"Financial markets","n":"Bond market: G-secs, RBI Retail Direct, AT1, green bonds","y":[23,24]},{"id":"tf10","p":"fin","sec":"Financial markets","n":"Equity market and SEBI; value vs growth investing","y":[24,25]},{"id":"tf11","p":"fin","sec":"Financial markets","n":"Forex market and internationalisation of the rupee","y":[]},{"id":"tf12","p":"fin","sec":"General topics","n":"Basics of derivatives","y":[24]},{"id":"tf13","p":"fin","sec":"General topics","n":"Financial risk management and Basel III","y":[21]},{"id":"tf14","p":"fin","sec":"General topics","n":"Global financial developments and international banking","y":[22]},{"id":"tf15","p":"fin","sec":"General topics","n":"Alternate sources of finance, cost-benefit, PPP","y":[]},{"id":"tf16","p":"fin","sec":"General topics","n":"Corporate governance in the banking sector","y":[26]},{"id":"tf17","p":"fin","sec":"General topics","n":"Union Budget: concepts, approach, trends","y":[21,25]},{"id":"tf18","p":"fin","sec":"General topics","n":"Inflation: WPI, CPI, remedies, growth balance","y":[25]},{"id":"tf19","p":"fin","sec":"General topics","n":"Accounting: balance sheet, P&L, cash flow","y":[]},{"id":"tf20","p":"fin","sec":"General topics","n":"Accounting: ratio analysis","y":[]},{"id":"te1","p":"esi","sec":"Social structure","n":"Gender issues and women-led development","y":[22,23,24,25,26]},{"id":"te2","p":"esi","sec":"Measurement of growth","n":"Poverty alleviation and welfare","y":[21,22,23,24,25]},{"id":"te3","p":"esi","sec":"Measurement of growth","n":"Employment generation and youth employment","y":[22,24,26]},{"id":"te4","p":"esi","sec":"Social structure","n":"Demographic trends and demographic dividend","y":[21,26]},{"id":"te5","p":"esi","sec":"Measurement of growth","n":"Sustainable development, environment and climate change","y":[21,23,24,25]},{"id":"te6","p":"esi","sec":"Indian economy","n":"Monetary and fiscal policy since 1991","y":[22,23,25]},{"id":"te7","p":"esi","sec":"Social structure","n":"Urbanisation and migration","y":[22,23,25]},{"id":"te8","p":"esi","sec":"Indian economy","n":"Industrial and labour policy, reforms, start-ups","y":[22,23,24]},{"id":"te9","p":"esi","sec":"Indian economy","n":"Indian agriculture","y":[26]},{"id":"te10","p":"esi","sec":"Indian economy","n":"Public finance and Finance Commission","y":[21]},{"id":"te11","p":"esi","sec":"Indian economy","n":"Role of banks and RBI in development; money market linkages","y":[22,24,26]},{"id":"te12","p":"esi","sec":"Globalization","n":"Globalisation, opening up and balance of payments","y":[21]},{"id":"te13","p":"esi","sec":"Indian economy","n":"Economic Survey and Union Budget priorities","y":[21,24]},{"id":"te14","p":"esi","sec":"Indian economy","n":"Industrial developments and services sector","y":[24,26]},{"id":"te15","p":"esi","sec":"Social structure","n":"Multiculturalism and social justice","y":[22,25]},{"id":"te16","p":"esi","sec":"Social structure","n":"Human development and social sectors","y":[]},{"id":"te17","p":"esi","sec":"Globalization","n":"Export-Import policy, WTO, IMF and World Bank","y":[23,25]},{"id":"te18","p":"esi","sec":"Globalization","n":"Regional cooperation and international economic issues","y":[26]},{"id":"te19","p":"esi","sec":"Indian economy","n":"Economic history of India and political economy","y":[]},{"id":"te20","p":"esi","sec":"Measurement of growth","n":"National income and per capita income","y":[]},{"id":"tg1","p":"ga","sec":"Monthly magazine","n":"GA Nov 2026: banking, economy and RBI","y":[],"from":"2026-12-05"},{"id":"tg2","p":"ga","sec":"Monthly magazine","n":"GA Nov 2026: national: schemes, government, reports and indices","y":[],"from":"2026-12-05"},{"id":"tg3","p":"ga","sec":"Monthly magazine","n":"GA Nov 2026: international, appointments, awards, sports, misc.","y":[],"from":"2026-12-05"},{"id":"tg4","p":"ga","sec":"Static and budget GA","n":"Banking awareness: RBI, regulators, banking structure","y":[],"from":"2026-12-01"},{"id":"tg5","p":"ga","sec":"Monthly magazine","n":"GA Dec 2026: banking, economy and RBI","y":[],"from":"2027-01-05"},{"id":"tg6","p":"ga","sec":"Monthly magazine","n":"GA Dec 2026: national: schemes, government, reports and indices","y":[],"from":"2027-01-05"},{"id":"tg7","p":"ga","sec":"Monthly magazine","n":"GA Dec 2026: international, appointments, awards, sports, misc.","y":[],"from":"2027-01-05"},{"id":"tg8","p":"ga","sec":"Static and budget GA","n":"Government schemes compendium, part 1","y":[],"from":"2026-12-01"},{"id":"tg9","p":"ga","sec":"Static and budget GA","n":"Government schemes compendium, part 2","y":[],"from":"2026-12-01"},{"id":"tg10","p":"ga","sec":"Static and budget GA","n":"Reports and indices compendium","y":[],"from":"2026-12-01"},{"id":"tg11","p":"ga","sec":"Static and budget GA","n":"Important days, defence, science and technology","y":[],"from":"2026-12-01"},{"id":"tg12","p":"ga","sec":"Monthly magazine","n":"GA Jan 2027: banking, economy and RBI","y":[],"from":"2027-02-05"},{"id":"tg13","p":"ga","sec":"Monthly magazine","n":"GA Jan 2027: national: schemes, government, reports and indices","y":[],"from":"2027-02-05"},{"id":"tg14","p":"ga","sec":"Monthly magazine","n":"GA Jan 2027: international, appointments, awards, sports, misc.","y":[],"from":"2027-02-05"},{"id":"tg15","p":"ga","sec":"Static and budget GA","n":"Economic Survey 2026-27 highlights","y":[],"from":"2027-01-31"},{"id":"tg16","p":"ga","sec":"Static and budget GA","n":"Union Budget 2027-28 highlights","y":[],"from":"2027-02-01"},{"id":"tg17","p":"ga","sec":"Static and budget GA","n":"RBI monetary policy and key rates (latest)","y":[],"from":"2027-02-08"},{"id":"tg18","p":"ga","sec":"Monthly magazine","n":"GA Feb 2027: banking, economy and RBI","y":[],"from":"2027-03-05"},{"id":"tg19","p":"ga","sec":"Monthly magazine","n":"GA Feb 2027: national: schemes, government, reports and indices","y":[],"from":"2027-03-05"},{"id":"tg20","p":"ga","sec":"Monthly magazine","n":"GA Feb 2027: international, appointments, awards, sports, misc.","y":[],"from":"2027-03-05"},{"id":"tg21","p":"ga","sec":"Monthly magazine","n":"GA Mar 2027: banking, economy and RBI","y":[],"from":"2027-04-03"},{"id":"tg22","p":"ga","sec":"Monthly magazine","n":"GA Mar 2027: national: schemes, government, reports and indices","y":[],"from":"2027-04-03"},{"id":"tg23","p":"ga","sec":"Monthly magazine","n":"GA Mar 2027: international, appointments, awards, sports, misc.","y":[],"from":"2027-04-03"},{"id":"tq1","p":"qre","sec":"Reasoning","n":"Puzzles: floor and flat","y":[]},{"id":"tq2","p":"qre","sec":"Quant","n":"DI: tabular and bar","y":[]},{"id":"tq3","p":"qre","sec":"English","n":"Reading comprehension (economy and banking passages)","y":[]},{"id":"tq4","p":"qre","sec":"Reasoning","n":"Puzzles: box and scheduling (day/month)","y":[]},{"id":"tq5","p":"qre","sec":"Quant","n":"DI: pie and line","y":[]},{"id":"tq6","p":"qre","sec":"English","n":"Cloze test and fillers","y":[]},{"id":"tq7","p":"qre","sec":"Reasoning","n":"Seating: linear","y":[]},{"id":"tq8","p":"qre","sec":"Quant","n":"DI: caselet and missing DI","y":[]},{"id":"tq9","p":"qre","sec":"English","n":"Error detection and sentence improvement","y":[]},{"id":"tq10","p":"qre","sec":"Reasoning","n":"Seating: circular and square","y":[]},{"id":"tq11","p":"qre","sec":"Quant","n":"Arithmetic DI","y":[]},{"id":"tq12","p":"qre","sec":"English","n":"Para jumbles and connectors","y":[]},{"id":"tq13","p":"qre","sec":"Reasoning","n":"Syllogism","y":[]},{"id":"tq14","p":"qre","sec":"Quant","n":"Number series (missing and wrong)","y":[]},{"id":"tq15","p":"qre","sec":"English","n":"Vocabulary and word usage","y":[]},{"id":"tq16","p":"qre","sec":"Reasoning","n":"Inequality","y":[]},{"id":"tq17","p":"qre","sec":"Quant","n":"Quadratic equations and quantity comparison","y":[]},{"id":"tq18","p":"qre","sec":"Reasoning","n":"Blood relations and direction","y":[]},{"id":"tq19","p":"qre","sec":"Quant","n":"Approximation and simplification","y":[]},{"id":"tq20","p":"qre","sec":"Reasoning","n":"Coding-decoding (new pattern)","y":[]},{"id":"tq21","p":"qre","sec":"Quant","n":"Arithmetic: percentage, profit-loss, SI/CI","y":[]},{"id":"tq22","p":"qre","sec":"Reasoning","n":"Input-output","y":[]},{"id":"tq23","p":"qre","sec":"Quant","n":"Arithmetic: time-work, speed-distance, boats","y":[]},{"id":"tq24","p":"qre","sec":"Reasoning","n":"Data sufficiency","y":[]},{"id":"tq25","p":"qre","sec":"Quant","n":"Arithmetic: ratio, ages, mixture, partnership","y":[]},{"id":"tq26","p":"qre","sec":"Reasoning","n":"Critical reasoning","y":[]},{"id":"tq27","p":"qre","sec":"Quant","n":"Probability, P&C, mensuration","y":[]},{"id":"tq28","p":"qre","sec":"Reasoning","n":"Order-ranking and alphanumeric series","y":[]}];
+const PN={mgmt:'Management',fin:'Finance',esi:'ESI',ga:'GA',qre:'QRE'};
+const S={settings:{...DEF},logs:{},topics:{},tests:{}};
+let db=null,mode='loading';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const ds=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const pd=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)};
+const add=(s,n)=>{const d=pd(s);d.setDate(d.getDate()+n);return ds(d)};
+const diff=(a,b)=>Math.round((pd(b)-pd(a))/864e5);
+const today=()=>ds(new Date());
+const fmtD=s=>pd(s).toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short'});
+const r1=n=>Math.round(n*10)/10;
+
+/* ---------- plan engine ---------- */
+/*ENGINE-START*/
+const REVD=[7,21,45],REVS={qre:[7,21],ga:[3,10,25]};const revOf=p=>REVS[p]||REVD;
+const P2=['mgmt','fin','esi'];
+let PROJ={byDate:{},byId:{},r2Id:{},unc:[],r2gap:[],p1gap:[],behind:false};
+function trOf(s){const c=S.settings;if(s<=c.t1)return'Tranche 1';if(s<c.p1)return s<=c.t2?'Tranche 2':'Tranche 2 (extended)';return'Tranche 3'}
+function base0(s){const c=S.settings;
+ if(s<c.start||s>c.p2)return{t:0,tr:s>c.p2?'Done':'Before plan',kind:'none'};
+ if(s===c.p1)return{t:0,tr:'Phase 1 exam',kind:'exam'};if(s===c.p2)return{t:0,tr:'Phase 2 exam',kind:'exam'};
+ const d=pd(s),wd=d.getDay(),wk=Math.floor((d.getDate()-1)/7)+1,extra=(c.extra||[]).includes(s);
+ const off=extra||wd===0||(wd===6&&(wk===2||wk===4));const n=Math.floor(diff(c.start,s)/7);
+ const rest=!extra&&c.leave!=='none'&&n%4===3&&((c.leave==='sun'&&wd===0)||(c.leave==='wed'&&wd===3));
+ return{t:rest?0:(off?+c.off:+c.wd),tr:trOf(s),kind:rest?'rest':'study',off,wd,d,extra,sun:wd===0&&!extra,s}}
+let T3C=null,T3K='',T3X=false;
+function t3cal(){const c=S.settings;const k=[c.p1,c.p2,c.start,c.leave,(c.extra||[]).join()].join('|');if(k===T3K)return T3C;T3K=k;
+ const cand=[];for(let s=add(c.p1,2);s<c.p2;s=add(s,1)){const b=base0(s);if(b.kind==='study'&&b.off&&diff(s,c.p2)>=6)cand.push(s)}
+ const sims=[];for(let i=cand.length-1;i>=0&&sims.length<4;i--)if(!sims.length||diff(cand[i],sims[sims.length-1])>=6)sims.push(cand[i]);
+ sims.reverse();T3C={sims};return T3C}
+function base(s){const c=S.settings;const b=base0(s);if(b.kind!=='study')return b;
+ if(b.tr.startsWith('Tranche 2')){const dl=diff(s,c.p1);if(dl===1)b.t2='light';else if(dl===2&&!b.off)b.t2='anal';else if(!b.off&&c.wkm&&s>=c.wkm)b.t2=(b.wd===1||b.wd===3||b.wd===5)?'mock':'anal'}
+ if(b.tr==='Tranche 3'){const C=t3cal(),dl=diff(s,c.p2);let ps=add(s,-1);while(ps>c.p1&&base0(ps).kind!=='study')ps=add(ps,-1);
+  b.t3=dl===1?'light':s===add(c.p1,1)?'diag':C.sims.includes(s)?'sim':(ps>c.p1&&C.sims.includes(ps))?(b.off?'evalw':'eval'):b.off?(dl>=6?'pair':dl>=3?'evalw':'outline'):(b.wd===3&&dl>3&&Math.floor(diff(c.p1,s)/7)%2===0)?'eng':'write';
+  if(b.t3==='sim')b.simNo=C.sims.indexOf(s)+1}
+ return b}
+function subjOf(b){return b.off?'esi':(b.wd===1||b.wd===3||b.wd===5)?'mgmt':'fin'}
+function slotsOf(b){if(b.kind!=='study')return[];
+ if(b.tr==='Tranche 1'){if(b.sun)return[{q:'p2',o:['esi','fin','mgmt']},{q:'ga'}];if(b.off)return[{q:'p2',o:['esi','fin','mgmt']},{q:'p2',o:['esi','fin','mgmt'],catchup:1},{q:'qre'}];const sj=subjOf(b);return[{q:'p2',o:[sj,'esi','fin','mgmt']},{q:'qre'}]}
+ if(b.tr.startsWith('Tranche 2')){if(b.t2==='mock'||b.t2==='light')return[];if(b.t2==='anal')return[{q:'ga'}];return b.off?[{q:'ga'},{q:'p2',o:['esi','fin','mgmt'],only:1}]:[{q:'ga'},{q:'qre'},{q:'p2',o:['esi','fin','mgmt'],only:1}]}
+ return b.t3==='write'?[{q:'r2'},{q:'r2'}]:b.t3==='evalw'?[{q:'r2'},{q:'r2'}]:[]}
+function computeProj(){const c=S.settings,t=today();const all=allTopics();const st=id=>S.topics[id]||{};
+ const run=behind=>{const q={};for(const p of ['mgmt','fin','esi','ga','qre'])q[p]=all.filter(x=>x.p===p&&!st(x.id).studied);
+  const freq=x=>(x.y||[]).length;let r2=all.filter(x=>P2.includes(x.p)&&!st(x.id).r2).sort((a,b)=>freq(b)-freq(a));
+  const P={byDate:{},byId:{},r2Id:{},unc:[],r2gap:[],p1gap:[],behind};
+  const doneToday=all.filter(x=>st(x.id).studied===t),r2Today=all.filter(x=>st(x.id).r2===t);
+  for(let s=t<c.start?c.start:t;s<c.p2;s=add(s,1)){const b=base(s);const sl=slotsOf(b);const out=[];
+   for(const z of sl){let x=null,done=false;
+    if(s===t){const pool=z.q==='r2'?r2Today:doneToday.filter(y=>z.q==='p2'?P2.includes(y.p):y.p===z.q);if(pool.length){x=pool.shift();done=true;if(z.q==='r2')r2Today.splice(r2Today.indexOf(x),1);else doneToday.splice(doneToday.indexOf(x),1)}}
+    if(!x){if(z.catchup&&!behind){out.push(null);continue}
+     if(z.q==='p2'){for(const k of z.o){if(q[k].length){x=q[k].shift();break}}}
+     else if(z.q==='ga'){const i=q.ga.findIndex(y=>!y.from||y.from<=s);if(i>=0&&s<c.p1)x=q.ga.splice(i,1)[0]}
+     else if(z.q==='qre'){if(s<c.p1)x=q.qre.shift()||null}
+     else if(z.q==='r2'){const nw=['esi','fin','mgmt'].map(k=>q[k]).find(a=>a.length);if(nw){x=nw.shift();out.push({x,kind:'new'});P.byId[x.id]=s;continue}
+      const i=r2.findIndex(y=>!P.r2Id[y.id]&&(st(y.id).studied||P.byId[y.id]));if(i>=0){x=r2.splice(i,1)[0]}}}
+    if(x){if(z.q==='r2'){P.r2Id[x.id]=s;out.push({x,kind:'r2',done})}else{if(!done)P.byId[x.id]=s;out.push({x,kind:'study',done,catchup:z.catchup})}}else out.push(null)}
+   P.byDate[s]=out}
+  P.unc=[...q.mgmt,...q.fin,...q.esi];P.r2gap=r2.filter(y=>!P.r2Id[y.id]);P.p1gap=[...q.ga,...q.qre];return P};
+ const spill=P=>Object.entries(P.byId).filter(([id,d])=>d>c.t1&&P2.includes((all.find(x=>x.id===id)||{}).p)).length;
+ T3X=false;let P=run(false);P.spill=spill(P);if(P.unc.length||P.spill>3){P=run(true);P.spill=spill(P)}PROJ=P}
+function nm(a,alt){return a&&a.x?`${PN[a.x.p]}: ${a.x.n}${a.done?' ✓':''}${a.catchup?' (catch-up)':''}`:alt}
+function dayPlan(s){const b=base(s);const c=S.settings;
+ if(b.kind==='none')return{t:0,tr:b.tr,p1:0,p2:0,tasks:[],tag:[]};
+ if(b.kind==='exam')return{t:0,tr:b.tr,p1:0,p2:0,tasks:[s===c.p1?'Phase 1 exam day. Light GA flash revision in the morning only.':'Phase 2 exam day. Glance at your answer outlines only.'],tag:['exam']};
+ if(b.kind==='rest')return{t:0,tr:b.tr,p1:0,p2:0,tasks:['Rest day. No study: sleep, family, a walk. This is part of the plan.'],tag:['rest']};
+ const t=b.t,m=x=>Math.round(t*60*x),A=PROJ.byDate[s]||[],tag=[];let p1=0,tasks=[];if(b.extra)tag.push('extra');
+ if(b.tr==='Tranche 1'){
+  if(b.sun){p1=.2*t;tag.push('quiz');tasks=[`${m(1/3)} min: ${nm(A[0],'ESI topic')} (read the CGB PDF, then recall)`,`${m(1/15)} min: gist for that topic`,`${m(.2)} min: descriptive quiz, 1 ESI + 1 FM answer, then self-check`,`${m(.2)} min: revisions due (list on the right)`,`${m(.2)} min: ${nm(A[1],'CGB GA magazine')}`]}
+  else if(b.off){p1=A[1]?.1*t:.3*t;tasks=[`${m(1/3)} min: ${nm(A[0],'ESI topic')} (read the CGB PDF, then recall)`,`${m(1/15)} min: gist for that topic`,`${m(.2)} min: revisions due (list on the right)`,...(A[1]?[`${m(.2)} min: ${nm(A[1])} + gist — you are behind plan, so this hour takes a topic from QRE time`,`${m(.1)} min: ${A[2]?nm(A[2]):'QRE practice'}`]:[`${m(.3)} min: ${A[2]?nm(A[2])+' — timed practice':'QRE timed sectional practice'}`]),`${m(.1)} min: CGB English bulletin: write one precis`]}
+  else if(b.wd===3||b.wd===5){p1=t/6;tasks=[`${m(3/8)} min: ${nm(A[0],'next topic')} (read the CGB PDF, then recall)`,`${m(1/6)} min: gist for today's topic`,`${m(1/6)} min: revisions due (list on the right)`,`${m(1/6)} min: ${A[1]?nm(A[1])+' (start with 10 questions from a QRE topic due for revision)':'QRE: reasoning puzzle set'}`,`${m(1/8)} min: precis from the CGB English bulletin`]}
+  else{p1=.208*t;tasks=[`${m(.458)} min: ${nm(A[0],'next topic')} (read the CGB PDF, then recall)`,`${m(1/6)} min: gist for today's topic`,`${m(1/6)} min: revisions due (list on the right)`,`${m(.208)} min: ${A[1]?nm(A[1])+' (start with 10 questions from a QRE topic due for revision)':'QRE: reasoning puzzle set'}`]}}
+ else if(b.tr.startsWith('Tranche 2')){p1=.8*t;const ext=b.tr!=='Tranche 2';const sn=Math.floor(diff(c.t1,s)/7);const quiz=b.sun&&(ext||sn%2===0);
+  const p2t=A[A.length-1]?`${nm(A[A.length-1])} + gist (first study — not yet covered)`:quiz?'Phase 2 descriptive quiz (2 answers)':'revisions due (Phase 2 and GA)';
+  if(b.t2==='light'){p1=t;tasks=['Light revision only: GA flash notes, formula sheet, your error log. No mock. Sleep early.']}
+  else if(b.t2==='mock'){p1=t;tag.push('mock');tasks=[`${m(1)} min: full Phase 1 mock under exam timing (analysis tomorrow)`]}
+  else if(b.t2==='anal'){p1=.75*t;tasks=[`${m(.5)} min: analyse yesterday's mock: log every wrong question and its cause`,`${m(.25)} min: ${nm(A[0],diff(s,c.p1)===2?'GA flash revision':'GA revision (CGB current affairs)')}`,`${m(.25)} min: revisions due (Phase 2 and GA)`]}
+  else if(b.off){tag.push('mock');if(quiz)tag.push('quiz');tasks=[`${m(.4)} min: full Phase 1 mock under exam timing`,`${m(.3)} min: mock analysis: log every wrong question and its cause`,`${m(.1)} min: ${nm(A[0],'GA revision (CGB current affairs)')}`,`${m(.2)} min: ${p2t}`]}
+  else tasks=[`${m(.45)} min: ${nm(A[0],'GA revision (CGB current affairs)')}`,`${m(.35)} min: ${A[1]?nm(A[1]):'QRE sectional: weakest area from your last mock'}`,`${m(.2)} min: ${p2t}`]}
+ else{const w=a=>a?(a.kind==='new'?`${nm(a)} — first study (not covered earlier)`:`Answer writing — ${nm(a)}: revise outline, then one timed answer`):'Answer writing on a weak topic from your last mock';const k=b.t3;
+  if(k==='light')tasks=['Light revision only: answer outlines and data bank headings. No mock. Sleep early.'];
+  else if(k==='diag'){tag.push('p:FM');tasks=['120 min: FM paper (diagnostic) under exam timing','Rest of the day off — you wrote Phase 1 yesterday']}
+  else if(k==='sim'){tag.push('sim');tasks=[`Full exam simulation #${b.simNo}: ESI, English and FM in exam order with real breaks (about 5.5 h)`,'Evaluation on your next study day']}
+  else if(k==='pair'){tag.push('p:ESI+FM');tasks=[`${m(.4)} min: ESI paper under exam timing`,`${m(.4)} min: FM paper under exam timing`,`${m(.2)} min: self-evaluation against outlines`]}
+  else if(k==='eng'){tag.push('p:English');tasks=['90 min: English paper (essay, precis, RC) under exam timing',`${Math.max(0,m(1)-90)} min: self-check structure and vocabulary`]}
+  else if(k==='eval')tasks=[`${m(1)} min: evaluate the last simulation: mark every answer against your outlines and list 3 fixes`];
+  else if(k==='evalw')tasks=[`${m(.4)} min: evaluate the last mock against your outlines`,`${m(.2)} min: revisions due (list on the right)`,...[0,1].map(i=>`${m(.2)} min: ${w(A[i])}`)];
+  else if(k==='outline')tasks=[`${m(.5)} min: read every answer outline (all three files)`,`${m(.5)} min: data, reports and quotes bank`];
+  else tasks=[`${m(1/3)} min: ${w(A[0])}`,`${m(1/3)} min: ${w(A[1])}`,`${m(5/24)} min: revisions due (list on the right)`,`${m(1/8)} min: one precis`]}
+ return{t,tr:b.tr,p1,p2:t-p1,tasks,tag}}
+function planRange(a,b){let p1=0,p2=0;for(let s=a;s<=b;s=add(s,1)){const p=dayPlan(s);p1+=p.p1;p2+=p.p2}return{p1,p2}}
+function nextDue(st,p){if(!st||!st.studied)return null;const R=revOf(p);const n=(st.revs||[]).length;if(n>=R.length)return null;return add(st.studied,R[n])}
+function dueList(t){const c=S.settings;return allTopics().filter(x=>!(t>=c.p1&&(x.p==='ga'||x.p==='qre'))).map(x=>{const st=S.topics[x.id];const d=nextDue(st,x.p);if(st&&st.studied&&!st.gist&&P2.includes(x.p))return{...x,n:-1,d:st.studied,gistDue:1};return d&&d<=t?{...x,n:(st.revs||[]).length,d}:null}).filter(Boolean).sort((a,b)=>a.d<b.d?-1:1)}
+function allTopics(){const out=TOPICS.map(x=>({id:x.id,name:x.n,n:x.n,sec:PN[x.p]+' · '+x.sec,p:x.p,y:x.y}));for(const t of Object.values(S.topics))if(t.custom)out.push({id:t.id,name:t.name,n:t.name,sec:t.sec,p:t.p||'esi',y:[],custom:1});return out}
+/*ENGINE-END*/
+
+function logSum(f){let o={p1:0,p2:0,t:0,days:0,gist:0,edi:0,by:{}};for(const[k,l]of Object.entries(S.logs)){if(f&&!f(k))continue;let any=0;for(const[c,,ph]of CATS){const v=+l[c]||0;o.by[c]=(o.by[c]||0)+v;if(ph===1)o.p1+=v;else o.p2+=v;any+=v}o.t+=any;if(any>0)o.days++;o.gist+=+l.gist||0;if(l.edi)o.edi++}return o}
+
+/* ---------- storage ---------- */
+const q={};
+function put(path,obj){if(mode==='db'){q[path]=(q[path]||Promise.resolve()).then(()=>db.doc(path).set(obj)).catch(e=>flash('Could not save: '+e.message));return q[path]}saveLocal()}
+function del(path){if(mode==='db')return db.doc(path).delete().catch(e=>flash('Could not delete: '+e.message));saveLocal()}
+function saveLocal(){try{localStorage.setItem('rbiB',JSON.stringify(S))}catch(e){flash('This browser cannot save data.')}}
+function flash(t){$('banner').textContent=t}
+async function init(){
+ mode='local';try{const j=JSON.parse(localStorage.getItem('rbiB')||'null');if(j){Object.assign(S.settings,j.settings||{});S.logs=j.logs||{};S.topics=j.topics||{};S.tests=j.tests||{}}}catch(e){flash('This browser is blocking storage, so nothing will be saved. Try another browser.')}
+ if(!localStorage.getItem('rbiB'))flash('Saved on this device only. To bring your data from the Claude version: there, Settings → Copy backup; here, Settings → paste → Restore.');else flash('');
+ renderAll()}
+
+/* ---------- today ---------- */
+function renderToday(){
+ const t=today(),p=dayPlan(t),c=S.settings;
+ $('t-tr').textContent=p.tr;$('t-hrs').textContent=p.t?r1(p.t)+' h':'0 h';
+ $('t-hlab').textContent=p.tag.includes('rest')?'rest day':'planned today';
+ const a=p.t?p.p1/p.t*100:0;$('t-split').innerHTML=p.t?`<i style="width:${a}%;background:var(--bg)"></i><i style="width:${100-a}%;background:var(--red)"></i>`:'';
+ $('t-splab').textContent=p.t?`Phase 1: ${r1(p.p1)} h · Phase 2: ${r1(p.p2)} h`:'';
+ $('t-p1d').textContent=Math.max(0,diff(t,c.p1));$('t-p2d').textContent=Math.max(0,diff(t,c.p2));
+ $('t-date').textContent=fmtD(t)+(p.tag.length?' · '+p.tag.map(x=>({quiz:'quiz day',mock:'Ph1 mock day',dmock:'descriptive mock day',rest:'rest',exam:'exam'}[x])).join(', '):'');
+ const A=(PROJ.byDate[t]||[]).filter(a=>a&&!a.done);$('t-tasks').innerHTML=(p.tasks.map(x=>`<li>${esc(x)}</li>`).join('')||'<li>No study planned.</li>')+(A.length?`<li style="list-style:none;margin-top:10px;display:flex;flex-wrap:wrap;gap:6px">${A.map(a=>a.kind==='r2'?`<button class="sm pri" data-r2="${esc(a.x.id)}">Answer written: ${esc(a.x.n)}</button>`:`<button class="sm pri" data-st="${esc(a.x.id)}">Done: ${esc(a.x.n)}</button>`).join('')}</li>`:'');
+ const due=dueList(t);$('t-duec').textContent=due.length?`(${due.length})`:'';
+ $('t-due').innerHTML=due.slice(0,8).map(x=>x.gistDue?`<li><span>${esc(x.name)} <span class="mut" style="font-size:13px">gist pending</span></span><button class="sm" data-gi="${esc(x.id)}">Gist ✓</button></li>`:`<li><span>${esc(x.name)} <span class="mut" style="font-size:13px">rev ${x.n+1}</span></span><button class="sm" data-rev="${esc(x.id)}">Revised</button></li>`).join('')||'<li class="mut">Nothing due. Tick topics as studied on the Topics tab.</li>';
+ if(due.length>8)$('t-due').innerHTML+=`<li class="mut">…and ${due.length-8} more on the Topics tab.</li>`;
+ loadLog()}
+function loadLog(){const d=$('l-date').value||today();$('l-date').value=d;const l=S.logs[d]||{};
+ $('l-fields').innerHTML=CATS.map(([k,n,ph])=>`<div><label for="lf-${k}">${n} <span style="color:${ph===1?'var(--mut)':'var(--red)'}">· Ph${ph}</span></label><input type="number" id="lf-${k}" min="0" step="0.25" inputmode="decimal" value="${l[k]??''}"></div>`).join('');
+ $('l-gist').value=l.gist??'';$('l-edi').value=l.edi||'';$('l-note').value=l.note||'';$('l-msg').textContent=S.logs[d]?'Saved earlier. Editing it updates the day.':''}
+$('l-date').addEventListener('change',loadLog);
+$('l-save').addEventListener('click',()=>{const d=$('l-date').value||today();const o={date:d};for(const[k]of CATS){const v=parseFloat($('lf-'+k).value);if(v>0)o[k]=v}
+ const g=parseFloat($('l-gist').value);if(g>0)o.gist=g;if($('l-edi').value)o.edi=$('l-edi').value;if($('l-note').value.trim())o.note=$('l-note').value.trim();
+ S.logs[d]=o;put('logs/'+d,o);const tot=CATS.reduce((a,[k])=>a+(o[k]||0),0);$('l-msg').textContent=`Saved: ${r1(tot)} h on ${fmtD(d)}.`;renderProgress();renderPlan()});
+
+/* ---------- topics ---------- */
+function setTopic(id,patch){const base=S.topics[id]||{id};const o={...base,...patch,id};S.topics[id]=o;put('topics/'+id,o)}
+function renderTopics(){const f=$('tp-f').value,t=today();let html='',sec='',cnt={all:0,done:0,gist:0,due:0};
+ for(const x of allTopics()){const st=S.topics[x.id]||{};const d=nextDue(st,x.p);const isDue=d&&d<=t;cnt.all++;if(st.studied)cnt.done++;if(st.gist)cnt.gist++;if(isDue)cnt.due++;
+  if(f==='due'&&!isDue)continue;if(f==='todo'&&st.studied)continue;if(f==='nogist'&&(!st.studied||st.gist))continue;const py=x.y||[];if(f==='hot'&&py.length<3)continue;if(f==='unsched'&&(st.studied||PROJ.byId[x.id]))continue;if(['mgmt','fin','esi','ga','qre'].includes(f)&&x.p!==f)continue;if(f==='never'&&py.length)continue;
+  if(x.sec!==sec){sec=x.sec;html+=`<p class="sec">${esc(sec)}</p>`}
+  const n=(st.revs||[]).length;
+  const meta=st.studied?`Studied ${fmtD(st.studied)} · ${n}/${revOf(x.p).length} revisions`+(d?` · next ${isDue?'<b style="color:var(--red)">due '+fmtD(d)+'</b>':fmtD(d)}`:' · fully revised'):(PROJ.byId[x.id]?'Planned for '+fmtD(PROJ.byId[x.id]):'<b style="color:var(--red)">Not scheduled — see Coverage</b>');
+  html+=`<div class="tp"><div><div>${esc(x.name)}${py.length>=3?' <span class="chip r">asked '+py.length+'/6 yrs</span>':''}</div><div class="meta">${meta}${P2.includes(x.p)?(st.r2?' · answer written '+fmtD(st.r2):PROJ.r2Id[x.id]?' · answer practice '+fmtD(PROJ.r2Id[x.id]):''):''}${py.length?' · descriptive PYQ: '+py.map(y=>"'"+y).join(' '):''}${st.gist?' · <span class="chip">gist ✓</span>':''}</div></div><div class="acts">`+
+  (st.studied?`<button class="sm" data-rev="${esc(x.id)}" ${d?'':'disabled'}>Revised</button>`:`<button class="sm" data-st="${esc(x.id)}">Studied</button>`)+
+  (P2.includes(x.p)&&st.studied&&!st.r2?`<button class="sm" data-r2="${esc(x.id)}">Answer ✓</button>`:'')+`<button class="sm" data-gi="${esc(x.id)}">${st.gist?'Gist ✓':'Gist'}</button>`+(st.studied?`<button class="sm" data-un="${esc(x.id)}" title="Clear progress">Reset</button>`:'')+(x.custom?`<button class="sm" data-rm="${esc(x.id)}">Remove</button>`:'')+`</div></div>`}
+ $('tp-list').innerHTML=html||'<p class="mut">No topics match this filter.</p>';
+ $('tp-sum').textContent=`${cnt.done}/${cnt.all} studied · ${cnt.gist} gists · ${cnt.due} due`+((PROJ.unc.length+PROJ.p1gap.length)?` · ${PROJ.unc.length+PROJ.p1gap.length} not scheduled`:' · every topic scheduled');
+ $('tp-pp').innerHTML=[...new Set(allTopics().filter(x=>!x.custom).map(x=>x.sec))].map(s=>`<option>${esc(s)}</option>`).join('')}
+$('tp-f').addEventListener('change',renderTopics);
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const t=today();
+ if(b.dataset.st){setTopic(b.dataset.st,{studied:t,revs:[]})}
+ else if(b.dataset.rev){const st=S.topics[b.dataset.rev];if(st)setTopic(b.dataset.rev,{revs:[...(st.revs||[]),t]})}
+ else if(b.dataset.r2){setTopic(b.dataset.r2,{r2:t})}
+ else if(b.dataset.gi){const st=S.topics[b.dataset.gi]||{};setTopic(b.dataset.gi,{gist:!st.gist})}
+ else if(b.dataset.un){const st=S.topics[b.dataset.un];setTopic(b.dataset.un,{studied:null,revs:[],gist:st?.gist||false})}
+ else if(b.dataset.rm){delete S.topics[b.dataset.rm];del('topics/'+b.dataset.rm)}
+ else if(b.dataset.tdel){delete S.tests[b.dataset.tdel];del('tests/'+b.dataset.tdel);renderTests();return}
+ else return;
+ renderAll()});
+$('tp-add').addEventListener('click',()=>{const nm=$('tp-nm').value.trim();if(!nm)return;const id='c'+Date.now();const sec=$('tp-pp').value;const o={id,name:nm,sec,p:sec.startsWith('ESI')?'esi':sec.startsWith('Finance')?'fin':'mgmt',custom:true};S.topics[id]=o;put('topics/'+id,o);$('tp-nm').value='';renderTopics()});
+
+/* ---------- progress ---------- */
+function renderCoverage(){const all=allTopics(),st=id=>S.topics[id]||{};const row=(lab,list,f)=>{const tot=list.length,done=list.filter(f).length;return`<div class="wk" style="grid-template-columns:170px minmax(0,1fr) 80px"><span>${lab}</span><div class="b"><i style="width:${tot?done/tot*100:0}%;background:var(--ink)"></i></div><span style="text-align:right">${done}/${tot}</span></div>`};
+ const p2=all.filter(x=>P2.includes(x.p));const gaps=[...PROJ.unc,...PROJ.p1gap];
+ let h=`<h3 style="font-size:20px">Coverage: ${gaps.length?'<span style="color:var(--red)">gaps found</span>':'every topic is scheduled before the exam'}</h3><p class="mut" style="margin:4px 0 10px;font-size:14px">Bars show what is done. The plan schedules everything else; if you fall behind, the 2nd/4th Saturday catch-up hour starts taking topics automatically${PROJ.behind?' — <b style="color:var(--red)">catch-up is ON now</b>':''}.${PROJ.spill?` ${PROJ.spill} Phase 2 topics are scheduled after Tranche 1 (in the 20% Phase 2 slot of Tranche 2, or Tranche 3).`:''}</p>`;
+ h+=row('Phase 2 first study',p2,x=>st(x.id).studied)+row('Phase 2 answer round',p2,x=>st(x.id).r2)+row('GA',all.filter(x=>x.p==='ga'),x=>st(x.id).studied)+row('QRE',all.filter(x=>x.p==='qre'),x=>st(x.id).studied);
+ if(PROJ.r2gap.length)h+=`<p class="mut" style="margin-top:10px;font-size:14px">Answer-writing slots are skipped (by your choice) for ${PROJ.r2gap.length} lower-priority topics: ${esc(PROJ.r2gap.map(x=>x.n).join('; '))}. They still get gist and all revisions.</p>`;
+ if(gaps.length)h+=`<p style="margin-top:10px"><b>Not scheduled (${gaps.length} topics):</b> ${esc(gaps.slice(0,8).map(x=>x.n).join('; '))}${gaps.length>8?'…':''}</p><p class="mut" style="font-size:14px">To fix: add extra study days in Settings (holidays, leave), or study two topics on a 5-hour day and tick both. The plan recalculates as soon as you do.</p>`;
+ $('p-cov').innerHTML=h}
+function renderProgress(){renderCoverage();const c=S.settings,t=today();const L=logSum();const end=t<c.start?c.start:(t>c.p2?c.p2:t);
+ const pTo=t<c.start?{p1:0,p2:0}:planRange(c.start,end);const pAll=planRange(c.start,c.p2);const pRem=t>=c.p2?{p1:0,p2:0}:planRange(add(t<c.start?add(c.start,-1):t,1),c.p2);
+ const pTot=pTo.p1+pTo.p2;const adh=pTot?Math.round(L.t/pTot*100):0;
+ $('p-head').textContent=pTot?`${adh}% of planned hours done so far`:'Your plan starts on '+fmtD(c.start);
+ $('p-sub').textContent=`${r1(L.t)} h logged over ${L.days} study days · plan total ${Math.round(pAll.p1+pAll.p2)} h from ${fmtD(c.start)} to ${fmtD(c.p2)}`;
+ const k=(lab,act,tgt,proj,cls)=>`<div class="kpi"><div class="mut" style="font-size:14px">${lab}</div><div class="n">${r1(act)}<span style="font-size:18px" class="mut"> / ${tgt} h</span></div><div class="bar"><i class="${cls}" style="width:${Math.min(100,act/tgt*100)}%"></i></div><div class="mut" style="font-size:13px;margin-top:8px">If you keep to the plan: ~${Math.round(proj)} h by the exam</div></div>`;
+ $('p-kpis').innerHTML=k('Phase 1 hours',L.p1,c.tp1,L.p1+planRange(add(t<c.start?add(c.start,-1):t,1),add(c.p1,-1)).p1,'')+k('Phase 2 hours',L.p2,c.tp2,L.p2+pRem.p2,'r')+k('Total hours',L.t,250,L.t+pRem.p1+pRem.p2,'')+
+ `<div class="kpi"><div class="mut" style="font-size:14px">Habits</div><div class="n">${Math.round(L.gist/60*10)/10}<span style="font-size:18px" class="mut"> h gist</span></div><div style="margin-top:8px;font-size:14px">${L.edi} editorials · ${Object.keys(S.tests).length} quizzes/mocks · ${allTopics().filter(x=>S.topics[x.id]?.studied).length} topics studied</div></div>`;
+ const wks=[];let w0=add(c.start,-((pd(c.start).getDay()+6)%7));for(let w=w0;w<=c.p2;w=add(w,7))wks.push(w);
+ const cur=wks.filter(w=>w<=t);const show=wks.filter(w=>w<=add(t,7)).slice(-10);const list=show.length?show:wks.slice(0,4);
+ let mx=1;const rows=list.map(w=>{const we=add(w,6);const pl=planRange(w,we);const lg=logSum(k=>k>=w&&k<=we);mx=Math.max(mx,pl.p1+pl.p2,lg.t);return{w,pl,lg}});
+ $('p-weeks').innerHTML=rows.map(({w,pl,lg})=>{const P=pl.p1+pl.p2;return`<div class="wk"><span>${fmtD(w).replace(/^\w+, /,'')}</span><div class="b"><i style="width:${P/mx*100}%;background:var(--line)"></i><i style="width:${lg.p1/mx*100}%;background:var(--ink);height:60%;top:20%"></i><i style="left:${lg.p1/mx*100}%;width:${lg.p2/mx*100}%;background:var(--red);height:60%;top:20%"></i></div><span class="num" style="text-align:right">${r1(lg.t)}/${r1(P)}</span></div>`}).join('');
+ const by=L.by;const m2=Math.max(1,...CATS.map(([k])=>by[k]||0));
+ $('p-subj').innerHTML=CATS.map(([k,n,ph])=>`<div class="wk" style="grid-template-columns:150px minmax(0,1fr) 60px"><span>${n}</span><div class="b"><i style="width:${(by[k]||0)/m2*100}%;background:${ph===1?'var(--ink)':'var(--red)'}"></i></div><span style="text-align:right">${r1(by[k]||0)} h</span></div>`).join('')}
+
+/* ---------- plan table ---------- */
+function renderPlan(){const c=S.settings,t=today();const MK=[];for(let s=add(c.t1,1);s<c.p1;s=add(s,1))if(dayPlan(s).tag.includes('mock'))MK.push(s);const mkn=s=>MK.indexOf(s)+1;const PP={ESI:0,FM:0,English:0,sim:0};for(let s=add(c.p1,1);s<c.p2;s=add(s,1)){const tg=dayPlan(s).tag;for(const x of tg){if(x==='sim'){PP.sim++;PP.ESI++;PP.FM++;PP.English++}else if(x.startsWith('p:'))for(const y of x.slice(2).split('+'))PP[y]++}}
+ const A=planRange(c.start,c.t1),B=planRange(add(c.t1,1),add(c.p1,-1)),C=planRange(add(c.p1,1),c.p2);
+ $('pl-sub').textContent=`Phase 1 full mocks planned: ${MK.length}${MK.length?` (first ${fmtD(MK[0])}, last ${fmtD(MK[MK.length-1])})`:''}. Phase 2 papers planned: ${PP.ESI+PP.FM+PP.English} (ESI ${PP.ESI}, FM ${PP.FM}, English ${PP.English}), including ${PP.sim} full exam simulations. Tranche 1: ${Math.round(A.p1+A.p2)} h · Tranche 2: ${Math.round(B.p1+B.p2)} h · Tranche 3: ${Math.round(C.p2)} h · Phase 1 total ${Math.round(A.p1+B.p1)} h · Phase 2 total ${Math.round(A.p2+B.p2+C.p2)} h. Rest days, quizzes and mocks are marked in each week. Topic dates are a projection: if you miss a day, the remaining topics move forward automatically. ✎ = answer-writing round in Tranche 3.`;
+ let rows='';let w=add(c.start,-((pd(c.start).getDay()+6)%7));
+ for(;w<=c.p2;w=add(w,7)){const we=add(w,6);let p1=0,p2=0,tg=new Set(),trs=new Set();
+  for(let s=w;s<=we;s=add(s,1)){const p=dayPlan(s);p1+=p.p1;p2+=p.p2;p.tag.forEach(x=>tg.add(x==='sim'?'SIM #'+base(s).simNo+' '+fmtD(s).split(',')[0]:x.startsWith('p:')?x.slice(2)+' '+fmtD(s).split(',')[0]:x==='mock'?'Mock #'+mkn(s)+' '+fmtD(s).split(',')[0]:x==='rest'?'rest '+fmtD(s).split(',')[0]:x==='exam'?(s===c.p1?'PHASE 1 EXAM':'PHASE 2 EXAM'):x));if(p.t||p.tag.length)trs.add(p.tr)}
+  const tps=[];for(let s=w;s<=we;s=add(s,1))for(const a of (PROJ.byDate[s]||[]))if(a)tps.push(fmtD(s).split(',')[0]+': '+(a.kind==='r2'?'✎ ':'')+PN[a.x.p]+' — '+a.x.n);const lg=logSum(k=>k>=w&&k<=we);const chips=[...tg].map(x=>`<span class="chip ${/EXAM|rest|Mock|SIM/.test(x)?'r':''}">${esc({quiz:'Ph2 quiz',dmock:'descriptive mocks',extra:'extra day'}[x]||x)}</span>`).join('');
+  rows+=`<tr class="${t>=w&&t<=we?'now':''}"><td>${fmtD(w).replace(/^\w+, /,'')}</td><td>${esc([...trs].join(' / '))}</td><td class="num">${r1(p1)}</td><td class="num">${r1(p2)}</td><td class="num">${r1(p1+p2)}</td><td class="num">${w<=t?r1(lg.t):''}</td><td>${chips}</td><td style="font-size:13px">${tps.map(esc).join('<br>')}</td></tr>`}
+ $('pl-tab').innerHTML=`<thead><tr><th>Week of</th><th>Tranche</th><th class="num">Ph1 h</th><th class="num">Ph2 h</th><th class="num">Planned</th><th class="num">Logged</th><th>Marked</th><th>Topics</th></tr></thead><tbody>${rows}</tbody>`}
+
+/* ---------- tests ---------- */
+function renderTests(){const arr=Object.values(S.tests).sort((a,b)=>a.date<b.date?1:-1);
+ $('ts-tab').innerHTML=`<thead><tr><th>Date</th><th>Type</th><th>Paper</th><th class="num">Score</th><th class="num">%</th><th>Takeaway</th><th></th></tr></thead><tbody>`+(arr.map(x=>`<tr><td>${esc(fmtD(x.date))}</td><td>${esc(x.type)}</td><td>${esc(x.paper)}</td><td class="num">${esc(x.score)}/${esc(x.max)}</td><td class="num">${x.max?Math.round(x.score/x.max*100):''}</td><td>${esc(x.note||'')}</td><td><button class="sm" data-tdel="${esc(x.id)}">Delete</button></td></tr>`).join('')||'<tr><td colspan="7" class="mut">No results yet. Your first Sunday quiz goes here.</td></tr>')+'</tbody>'}
+$('ts-add').addEventListener('click',()=>{const s=parseFloat($('ts-s').value),m=parseFloat($('ts-m').value);if(!(s>=0)||!(m>0)){$('ts-msg').textContent='Enter a score and the total marks.';return}
+ const id='t'+Date.now();const o={id,date:$('ts-d').value||today(),type:$('ts-t').value,paper:$('ts-p').value,score:s,max:m,note:$('ts-n').value.trim()};S.tests[id]=o;put('tests/'+id,o);$('ts-s').value='';$('ts-n').value='';$('ts-msg').textContent='Added.';renderTests();renderProgress()});
+
+/* ---------- settings ---------- */
+const SF=[['wkm','s-wkm'],['start','s-start'],['t1','s-t1'],['t2','s-t2'],['p1','s-p1'],['p2','s-p2'],['wd','s-wd'],['off','s-off'],['leave','s-leave'],['tp1','s-tp1'],['tp2','s-tp2']];
+function renderSettings(){for(const[k,id]of SF)$(id).value=S.settings[k];$('s-extra').value=(S.settings.extra||[]).join('\n')}
+$('s-save').addEventListener('click',()=>{const o={...S.settings};for(const[k,id]of SF){const v=$(id).value;o[k]=['wd','off','tp1','tp2'].includes(k)?+v:v}
+ o.extra=[...new Set($('s-extra').value.split(/\s+/).filter(x=>/^\d{4}-\d{2}-\d{2}$/.test(x)))].sort();
+ if(!(o.start<o.t1&&o.t1<o.p1&&o.p1<o.p2)){$('s-msg').textContent='Dates must run in order: start, Tranche 1 end, Phase 1, Phase 2.';return}
+ S.settings=o;put('app/settings',o);$('s-msg').textContent='Saved. Plan recalculated.';renderAll()});
+$('b-dl').addEventListener('click',()=>{const blob=new Blob([JSON.stringify(S)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='rbi-plan-backup-'+today()+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2000);$('b-msg').textContent='Backup file downloaded.'});
+$('b-file').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{$('b-txt').value=r.result;$('b-imp').click()};r.readAsText(f)});
+$('b-copy').addEventListener('click',async()=>{const j=JSON.stringify(S);$('b-txt').value=j;try{await navigator.clipboard.writeText(j);$('b-msg').textContent='Copied.'}catch(e){$('b-txt').select();$('b-msg').textContent='Select the text above and copy it.'}});
+$('b-imp').addEventListener('click',()=>{try{const j=JSON.parse($('b-txt').value);if(!j.settings)throw 0;S.settings={...DEF,...j.settings};S.logs=j.logs||{};S.topics=j.topics||{};S.tests=j.tests||{};
+ if(mode==='db'){put('app/settings',S.settings);for(const[k,v]of Object.entries(S.logs))put('logs/'+k,v);for(const[k,v]of Object.entries(S.topics))put('topics/'+k,v);for(const[k,v]of Object.entries(S.tests))put('tests/'+k,v)}else saveLocal();
+ $('b-msg').textContent='Restored.';renderAll()}catch(e){$('b-msg').textContent='That text is not a valid backup.'}});
+
+/* ---------- routing ---------- */
+const VIEWS=['today','progress','plan','topics','tests','settings'];
+function route(){const h=location.hash.slice(1);const v=VIEWS.includes(h)?h:'today';for(const x of VIEWS)$('v-'+x).classList.toggle('on',x===v);for(const a of document.querySelectorAll('#nav a'))a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+v)}
+addEventListener('hashchange',route);
+function renderAll(){computeProj();renderToday();renderProgress();renderPlan();renderTopics();renderTests();renderSettings()}
+$('ts-d').value=today();
+route();init();renderAll();
+if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script>
+</body>
+</html>
